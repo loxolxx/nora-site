@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Paiement - NORA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>NORA</h1>
+</header>
+
+<section class="paiement">
+  <h2>Paiement sécurisé</h2>
+  <p>Pour cette démo, cliquez sur “Payer” pour finaliser votre commande.</p>
+  <button onclick="payer()">💳 Payer</button>
+</section>
+
+<footer>
+  <p>© 2026 NORA - Tous droits réservés</p>
+</footer>
+
+<script>
+function payer() {
+  localStorage.removeItem("panier");
+  window.location.href = "merci.html";
+}
+</script>
+
+</body>
+</html>

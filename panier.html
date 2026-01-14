@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon Panier - NORA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>NORA</h1>
+  <button class="panier-btn" onclick="window.location.href='bagues.html'">← Continuer mes achats</button>
+</header>
+
+<nav>
+  <a href="index.html">Accueil</a>
+  <a href="bagues.html">Collection</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<section class="panier-section">
+  <h2>Votre Panier</h2>
+
+  <ul id="liste-panier"></ul>
+  <h3>Total : <span id="total">0 €</span></h3>
+
+  <button onclick="viderPanier()">🗑️ Vider le panier</button>
+  <button onclick="window.location.href='paiement.html'">💳 Passer au paiement</button>
+</section>
+
+<footer>
+  <p>© 2026 NORA - Tous droits réservés</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
